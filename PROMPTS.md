@@ -33,3 +33,47 @@ Ensure the feature works smoothly without affecting any existing simulator funct
 WORKING AND RESULT:
 Web browser simulator works perfectly for the given functions 
 i tested it with two parallel 1k ohm resistors connecting parallel to 5V source
+
+
+
+
+PROMPT 3:
+
+Modify the existing DC Circuit Simulator webpage by adding the following features:
+
+1. Rotate Component
+
+- Add a Rotate option/button.
+- Allow the user to select a specific component (resistor, battery, bulb, switch, etc.) and rotate only that selected component.
+- Each click should rotate the selected component by 90° clockwise.
+- The rotation must not affect other components or their connections.
+
+2. Switch ON/OFF
+
+- Add a functional switch component to the component toolbar.
+- Allow users to turn the switch ON and OFF by clicking it.
+- When ON, the circuit should be closed and current should flow normally.
+- When OFF, the circuit should be open and current should stop flowing.
+- Update circuit calculations and visual indicators accordingly.
+
+5. Save Circuit in Memory
+
+- Add a Save Circuit button.
+- Allow users to save their current circuit configuration in browser memory using localStorage.
+- Save component types, positions, rotations, connections, and switch states.
+- Automatically restore the last saved circuit when the webpage is reopened or refreshed.
+- Show a confirmation message when a circuit is successfully saved.
+
+Important Requirements
+
+- Keep the existing webpage design and functionality unchanged wherever possible.
+- Place the new buttons neatly in the existing toolbar or editing controls.
+- Make all buttons functional, not just visual.
+- Ensure that all features work together without breaking circuit connections or calculations.
+- Keep the interface simple, organized, and beginner-friendly.
+- Do not rebuild the entire webpage from scratch. Modify the existing code only.
+
+
+WORKING :
+It works correctly with ground but if ground is not there circuit fails to run and web_page stucks then we have to reload the web_paage in browser and also it saves the circuit only in browser not in computer memory 
+
