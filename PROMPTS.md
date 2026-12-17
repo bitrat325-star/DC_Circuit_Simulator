@@ -177,3 +177,23 @@ Requirements:
 
 RESULT:
 web page runs correctly but if i run a circuit without ground then it crashes 
+
+
+PROMPT 6:
+Modify the circuit simulator's error-handling system.
+
+Requirements:
+
+1. If the user clicks Run and the circuit has a missing ground, floating node, shorted source, or another circuit error, display an appropriate error message.
+2. Do not freeze, crash, or permanently block the simulator after displaying an error.
+3. Keep the circuit editable while the error message is displayed.
+4. Allow the user to correct the circuit and click Run again.
+5. Automatically clear the previous error message when the user runs the solver again successfully.
+6. Do not require refreshing the webpage to recover from an error.
+7. Preserve the existing circuit, components, wires, and their values after an unsuccessful run.
+8. Ensure every new Run attempt performs fresh circuit validation and does not reuse an old error state.
+
+
+
+RESULT:
+web page runs smoothly though it looks a little messy 
