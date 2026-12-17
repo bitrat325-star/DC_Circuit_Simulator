@@ -151,3 +151,29 @@ web_page runs with the clear messages for a missing ground or open circuit and t
 
 I tested it with a 50V source connected with 10 ohm and 5 ohm resistances in series with source and solver runs corrctly for this circuit
 
+ 
+
+
+ PROMPT 5:
+ Add an Undo button to the circuit simulator.
+
+Requirements:
+
+1. Place the Undo button in the top toolbar, beside the Delete button.
+2. When clicked, undo the most recent action performed by the user.
+3. Support undoing actions such as:
+   - Adding a component.
+   - Deleting a component.
+   - Moving a component.
+   - Rotating a component.
+   - Changing component values.
+   - Connecting or disconnecting wires.
+   - Turning switches ON or OFF.
+4. Restore the circuit to its exact previous state.
+5. Allow multiple consecutive undo operations.
+6. Disable the Undo button when there are no previous actions to undo.
+7. Do not clear or reset the entire circuit when Undo is clicked.
+8. Preserve all existing simulator features and functionality.
+
+RESULT:
+web page runs correctly but if i run a circuit without ground then it crashes 
