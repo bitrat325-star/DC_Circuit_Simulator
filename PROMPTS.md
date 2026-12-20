@@ -1,4 +1,4 @@
-PROPMT 1:
+## PROPMT 1:
 "Build a single-page web app in plain HTML, CSS and JavaScript. Show a grid
 where I can place a DC voltage source, resistors, a ground and wires, connect
 them, and set their values. Add a Run button that solves the circuit with
@@ -7,12 +7,13 @@ the simplest version that works for one source and two resistors in series,
 and explain the code structure before writing it."
 
 
-Resut : Successfull
+## Resut :
+ Successfull
 
 Status : AI generated the webpage,
 and it was saved and tested successfully in the browser
 
-PROMPT 2:
+## PROMPT 2:
 Modify the existing webpage circuit simulator by adding a Clear All button.
 
 Button placement: Place the Clear All button in the top toolbar of the circuit simulator, preferably on the far right side, alongside other control buttons such as Run, Pause, Undo, or Redo. Make it clearly visible and easy to access without interfering with the existing layout.
@@ -30,14 +31,14 @@ Design: Use a clean, modern button design with a trash/delete icon and a distinc
 
 Ensure the feature works smoothly without affecting any existing simulator functionality, tools, or settings.
 
-WORKING AND RESULT:
+## WORKING AND RESULT:
 Web browser simulator works perfectly for the given functions 
 i tested it with two parallel 1k ohm resistors connecting parallel to 5V source
 
 
 
 
-PROMPT 3:
+## PROMPT 3:
 
 Modify the existing DC Circuit Simulator webpage by adding the following features:
 
@@ -74,13 +75,13 @@ Important Requirements
 - Do not rebuild the entire webpage from scratch. Modify the existing code only.
 
 
-WORKING :
+## WORKING :
 It works correctly with ground but if ground is not there circuit fails to run and web_page stucks then we have to reload the web_paage in browser and also it saves the circuit only in browser not in computer memory 
 
 
 
 
-PROMPT 4:
+## PROMPT 4:
 
 Modify the existing circuit simulator to include an Automatic Circuit Error Detection and Warning System.
 
@@ -146,7 +147,7 @@ The panel should:
 
 7.Add a current source also
 
-WORKING:
+## WORKING:
 web_page runs with the clear messages for a missing ground or open circuit and there is also a current source option added in browserpage
 
 I tested it with a 50V source connected with 10 ohm and 5 ohm resistances in series with source and solver runs corrctly for this circuit
@@ -154,7 +155,7 @@ I tested it with a 50V source connected with 10 ohm and 5 ohm resistances in ser
  
 
 
- PROMPT 5:
+ ## PROMPT 5:
  Add an Undo button to the circuit simulator.
 
 Requirements:
@@ -175,11 +176,11 @@ Requirements:
 7. Do not clear or reset the entire circuit when Undo is clicked.
 8. Preserve all existing simulator features and functionality.
 
-RESULT:
+## RESULT:
 web page runs correctly but if i run a circuit without ground then it crashes 
 
 
-PROMPT 6:
+## PROMPT 6:
 Modify the circuit simulator's error-handling system.
 
 Requirements:
@@ -195,13 +196,13 @@ Requirements:
 
 
 
-RESULT:
+## RESULT:
 web page runs smoothly though it looks a little messy but it does not give error for a floating node
 
 
 
 
-PROMPT 7:
+## PROMPT 7:
 
 
 Modify the circuit simulator's node-voltage calculation and error-reporting system.
@@ -224,11 +225,11 @@ Important: Do not change the existing circuit editor, component placement, wirin
 
 Test case: A 12 V voltage source connected to a 1 kΩ resistor with the resistor's second terminal unconnected must produce an Open Circuit warning, and the floating node must display Undefined rather than 12 V.
 
-RESULT:
+## RESULT:
 The web_page works perfectly till now
 
 
-CHECKLIST RESULTS:
+## CHECKLIST RESULTS:
 
 The following circuit solver test cases have been successfully implemented and tested. All circuits are running correctly and producing the expected results:
 
@@ -240,7 +241,7 @@ The following circuit solver test cases have been successfully implemented and t
 
 4. Edit and Delete: Changing a 1 kΩ resistor to 2 kΩ correctly changes the current from 6 mA to 4 mA.
 
-PROMPT 7:MODIFIED VISUAL DESIGN
+## PROMPT 7:MODIFIED VISUAL DESIGN
 
 The webpage is fully functional, and all features, buttons, calculations, interactions, and circuit simulations are working correctly. Do not change, remove, or break any existing functionality or logic.
 
@@ -275,12 +276,12 @@ Final goal: Make the website look like a professionally developed electrical cir
 
 Before finishing, verify that all existing features still work exactly as they did before the redesign.
 
-RESULT:
+## RESULT:
  web_page visuals now look better  and it works correctly but it shows undefined node if ground is connected somewhere in between the connection wire between source and load
 
 
 
-PROMPT 8:
+## PROMPT 8:
 Fix the ground node detection and wire connectivity logic.
 
 When the ground component is connected anywhere along a continuous wire, the entire electrically connected wire network must be assigned to the ground node (Node 0).
@@ -297,6 +298,6 @@ Requirements:
 
 Do not change the existing circuit-solving functionality that is already working correctly.
 
-RESULT: 
+## RESULT: 
 Now the web_page works all correct till now
 
