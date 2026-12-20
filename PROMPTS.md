@@ -279,3 +279,24 @@ RESULT:
  web_page visuals now look better  and it works correctly but it shows undefined node if ground is connected somewhere in between the connection wire between source and load
 
 
+
+PROMPT 8:
+Fix the ground node detection and wire connectivity logic.
+
+When the ground component is connected anywhere along a continuous wire, the entire electrically connected wire network must be assigned to the ground node (Node 0).
+
+Requirements:
+
+1. Merge all electrically connected wire segments into one common node.
+2. Ensure ground connects to the actual electrical node, not just its visual position.
+3. If the source's negative terminal and the second terminals of the loads share the same continuous wire as ground, treat all of them as Node 0.
+4. Do not create separate undefined nodes for different segments of the same continuous wire.
+5. Use proper endpoint and junction detection with appropriate coordinate tolerance.
+6. Preserve correct nodal analysis and branch current calculations.
+7. Only display an undefined-node error when a component terminal is genuinely electrically disconnected.
+
+Do not change the existing circuit-solving functionality that is already working correctly.
+
+RESULT: 
+Now the web_page works all correct till now
+
