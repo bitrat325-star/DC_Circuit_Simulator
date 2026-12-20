@@ -196,4 +196,49 @@ Requirements:
 
 
 RESULT:
-web page runs smoothly though it looks a little messy 
+web page runs smoothly though it looks a little messy but it does not give error for a floating node
+
+
+
+
+PROMPT 7:
+
+
+Modify the circuit simulator's node-voltage calculation and error-reporting system.
+
+Problem: Currently, when a component terminal is left unconnected, the simulator sometimes assigns a voltage to the floating node (for example, N2 = 12 V). This is misleading because a floating node does not have a reliably defined voltage.
+
+Required changes:
+
+1. Detect all floating nodes and unconnected component terminals.
+2. If a node is floating, display its voltage as Undefined (Floating Node) instead of showing a numerical voltage.
+3. Do not use arbitrary or assumed voltage values for floating nodes in calculations.
+4. Clearly identify which component and terminal are unconnected (e.g., R1, terminal 2).
+5. Display an appropriate Open Circuit warning explaining the problem.
+6. Do not display misleading branch currents or node voltages as valid results.
+7. Keep the error warning visible until the circuit is corrected.
+8. Automatically recalculate the circuit when the user connects the missing wire.
+9. Once the circuit is complete, remove the warning and display the correct node voltages and branch currents.
+
+Important: Do not change the existing circuit editor, component placement, wiring, rotation, undo, delete, or clear-all functionality. Only improve floating-node detection, voltage calculation, and error reporting.
+
+Test case: A 12 V voltage source connected to a 1 kΩ resistor with the resistor's second terminal unconnected must produce an Open Circuit warning, and the floating node must display Undefined rather than 12 V.
+
+RESULT:
+The web_page works perfectly till now
+
+
+CHECKLIST RESULTS:
+
+The following circuit solver test cases have been successfully implemented and tested. All circuits are running correctly and producing the expected results:
+
+1. Series-Parallel Circuit: 12 V → 1 kΩ → (1 kΩ || 1 kΩ). Output: 8 mA total, 4 mA per parallel branch, and 4 V across the parallel pair.
+
+2. Two Voltage Sources: Output: Node A = 8.33 V, with branch currents of 1.67 mA and 6.67 mA.
+
+3. Bridge Circuit: Output: 6.86 V and 5.14 V node voltages, 1.71 mA across the bridge resistor, and 8.57 mA total current.
+
+4. Edit and Delete: Changing a 1 kΩ resistor to 2 kΩ correctly changes the current from 6 mA to 4 mA.
+
+
+
