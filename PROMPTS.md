@@ -301,3 +301,70 @@ Do not change the existing circuit-solving functionality that is already working
 ## RESULT: 
 Now the web_page works all correct till now
 
+
+
+## PROMPT 9:
+1. Add a Voltmeter
+
+- Add a voltmeter to the component toolbar.
+- Allow users to place it anywhere in the circuit.
+- It must be connected in parallel across the two points whose voltage is being measured.
+- Display the measured voltage in volts (V).
+- Show the polarity (+ and −) and handle negative readings correctly.
+- Update the reading automatically whenever the circuit is modified or simulated.
+
+2. Add an Ammeter
+
+- Add an ammeter to the component toolbar.
+- Allow users to place it in series with a branch.
+- Display the measured current in amperes (A).
+- Show current direction and handle negative readings correctly.
+- Prevent invalid connections that would break the circuit.
+
+3. Add Check My Answer Mode
+
+Create a separate mode called Check My Answer.
+
+When the user opens this mode:
+
+1. Allow the user to select a question or circuit.
+2. Display the circuit diagram and the required question.
+3. Provide an input field where the user can type their numerical answer.
+4. Allow the user to select the answer type:
+   - Voltage (V)
+   - Current (A)
+   - Resistance (Ω)
+   - Power (W)
+5. Add a Check Answer button.
+6. Compare the submitted answer against the simulator's independently calculated correct answer.
+7. Display:
+   - Correct! when the answer is correct.
+   - Incorrect! when the answer is wrong.
+8. If incorrect, provide a helpful hint explaining the concept or calculation step without immediately revealing the complete solution.
+9. Support decimal answers and a reasonable numerical tolerance to account for rounding differences.
+10. Display the correct answer and full explanation only when the user clicks Reveal Solution.
+
+4. Learning and Practice Features
+
+- Include beginner, intermediate and advanced difficulty levels.
+- Generate practice questions based on the circuits supported by the simulator.
+- Include questions about node voltages, branch currents, equivalent resistance, Ohm's law, KCL and KVL.
+- Keep track of attempted questions and correct answers.
+- Allow the user to retry incorrect questions.
+
+5. Important Technical Requirements
+
+- Calculate answers using the actual circuit-solving engine, not hardcoded values.
+- Ensure the voltmeter has very high resistance and the ammeter has very low resistance in the simulation model.
+- Ensure both instruments work with DC voltage sources, current sources and resistive circuits.
+- Handle open circuits, short circuits and invalid connections gracefully.
+- Keep the existing grid, component placement, rotation, wiring, undo, delete, save and simulation functionality intact.
+- Make the interface clean, intuitive and responsive.
+
+Most important: Do not merely add visual representations of a voltmeter and ammeter. They must provide electrically correct measurements, and Check My Answer must genuinely verify the user's calculations using the circuit solver.
+
+
+
+
+RESULT:
+The web page works perfectly
