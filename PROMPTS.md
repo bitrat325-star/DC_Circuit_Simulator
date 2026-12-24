@@ -420,3 +420,33 @@ Preserve all existing circuit functionality and UI.
 
 RESULT:
 web page now shows the animation for current flowing through the circuit
+
+
+## PROMPT 12:
+Light Mode and Dark Mode
+
+Add a theme toggle button to the simulator.
+
+1. Provide two options: Light Mode ☀️ and Dark Mode 🌙.
+2. Place the toggle in the top navigation bar.
+3. Light Mode:
+   - White or light-grey background.
+   - Dark text for readability.
+   - Clear, subtle borders around components.
+   - Keep circuit wires and component symbols easily visible.
+4. Dark Mode:
+   - Dark navy or charcoal background.
+   - Light-colored text.
+   - Slightly lighter panels and control backgrounds.
+   - Ensure circuit components, nodes, wires, and labels remain visible.
+5. Switch themes instantly without refreshing the page.
+6. Preserve the selected theme when navigating between simulator sections.
+7. Use CSS variables for theme colors so the entire interface updates consistently.
+8. Make sure buttons, inputs, menus, measurement labels, error messages, and circuit grids support both themes.
+9. Do not change the circuit simulation logic or existing functionality.
+10. Keep the existing layout and design intact; only add theme support.
+
+Important: The theme toggle must work throughout the entire application, not just change the page background.
+
+RESULT:
+dark/light mode has been added to circuit bench simulator
