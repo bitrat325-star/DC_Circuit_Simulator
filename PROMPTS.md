@@ -368,3 +368,25 @@ Most important: Do not merely add visual representations of a voltmeter and amme
 
 RESULT:
 The web page works perfectly
+
+## PROMPT 10:
+
+Add circuit saving and loading functionality to the existing circuit simulator.
+
+Requirements:
+
+1. Add a Save button to save the current circuit.
+2. Save all component positions, orientations, values, connections, wires, switches and other circuit properties.
+3. Add a Reload option to restore the last saved circuit.
+4. Add a Load option to load a previously saved circuit.
+5. Store saved circuits using browser localStorage so they remain available after closing or refreshing the webpage.
+6. When a saved circuit is loaded, reconstruct the exact same circuit.
+7. Running the loaded circuit must produce the same node voltages and branch currents as before saving.
+
+Do not save only the visual appearance. Save the actual electrical connections and simulation data too.
+
+Keep the existing circuit editor and all its functionality intact.
+
+RESULT:
+
+circuit saves in the web_page and reloads and loads when  saved
