@@ -390,3 +390,33 @@ Keep the existing circuit editor and all its functionality intact.
 RESULT:
 
 circuit saves in the web_page and reloads and loads when  saved
+
+
+## PROMPT 11:
+Add realistic current-flow animation and live electrical measurements to the existing circuit simulator.
+
+Current animation:
+
+1. Display small moving dots along wires to represent current flow.
+2. Animate the dots in the correct conventional current direction.
+3. For DC circuits, current direction must follow the calculated current direction.
+4. If current is zero, the dots should stop moving.
+5. Make the animation faster when the current magnitude is higher.
+6. Keep the animation smooth and visually clear.
+7. Update the animation whenever component values or switch states change.
+
+Live voltage and current labels:
+
+1. Display voltage labels at circuit nodes.
+2. Display current values on appropriate branches.
+3. Update the displayed values whenever the circuit is recalculated.
+4. Show voltage in volts (V), current in milliamperes (mA), and resistance in kilo-ohms (kΩ).
+5. Clearly distinguish voltage polarity and current direction.
+6. Avoid overlapping labels and components.
+
+The animation must represent actual calculated simulation results. Do not use random values or arbitrary current directions.
+
+Preserve all existing circuit functionality and UI.
+
+RESULT:
+web page now shows the animation for current flowing through the circuit
