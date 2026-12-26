@@ -450,3 +450,85 @@ Important: The theme toggle must work throughout the entire application, not jus
 
 RESULT:
 dark/light mode has been added to circuit bench simulator
+
+
+
+
+## PROMPT 13:
+Redesign the existing circuit simulator webpage to make it visually attractive, modern, clean, and professional. Use a well-organized three-panel layout.
+
+1. Overall Layout
+
+Create a three-column workspace:
+
+LEFT PANEL – Component Library
+
+- Place all component buttons in a vertical sidebar on the left.
+- Include Voltage Source, Current Source, Resistor, Ground, Wire, Switch, Voltmeter, and Ammeter.
+- Use attractive component icons with clear labels.
+- Organize components into categories such as Sources, Passive Components, Connections, and Measuring Instruments.
+- Give buttons subtle hover effects and highlighted selection states.
+
+CENTER PANEL – Circuit Workspace
+
+- Make the circuit grid the largest section in the middle.
+- Use a clean, light-colored grid with clearly visible grid points.
+- Allow users to place, connect, move, rotate, and arrange components easily.
+- Keep the workspace spacious and uncluttered.
+- Display the circuit diagram clearly, with enough room for larger circuits.
+- Show current-flow animations, wire colors, node voltages, and component measurements without overlapping.
+- Add zoom-in, zoom-out, and fit-to-screen controls.
+
+RIGHT PANEL – Solver and Results
+
+- Place the circuit solver panel on the right side.
+- Add a prominent and attractive RUN SIMULATION button.
+- Display solver status and circuit validation messages.
+- Show calculated node voltages and branch currents in organized sections.
+- Include voltage and current measurements with appropriate units.
+- Display errors such as missing ground, floating nodes, and invalid connections clearly.
+- Keep results in a neat, scrollable panel.
+
+2. Visual Design
+
+- Use a modern engineering software aesthetic.
+- Use a consistent color palette with navy blue, soft blue, white, and subtle accent colors.
+- Add rounded corners, soft shadows, and thin borders.
+- Use consistent typography and spacing.
+- Make icons visually consistent.
+- Avoid excessive colors, unnecessary decorations, and clutter.
+- Add smooth hover effects and subtle transitions.
+
+3. Header
+
+Create a sleek top navigation bar containing:
+
+- Circuit Simulator logo and name.
+- New Circuit option.
+- Save Circuit option.
+- Undo and Redo.
+- Light/Dark Mode toggle.
+- Clear All option.
+
+4. Responsive Design
+
+- Keep the three-panel layout on desktop.
+- Make the panels adaptable to smaller screens.
+- Allow side panels to collapse when screen space is limited.
+- Never let the circuit grid become too small to work with.
+
+5. Important Requirements
+
+- This is a redesign of the EXISTING circuit simulator, not a new application.
+- Preserve all existing functionality and JavaScript logic.
+- Do not remove or break the nodal analysis solver.
+- Preserve component placement, wire connections, rotation, deletion, undo, and redo.
+- Preserve current-flow animation and live electrical measurements.
+- Keep all existing event listeners and simulation calculations working.
+- Improve the UI without changing the underlying circuit-solving behavior.
+
+Final goal: The webpage should resemble a polished professional electrical engineering simulation application, with component buttons on the LEFT, a large interactive circuit grid in the CENTER, and the solver/results panel on the RIGHT.
+
+
+RESULT:
+Final version of web page has been working correctly
