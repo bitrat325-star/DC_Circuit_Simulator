@@ -532,3 +532,50 @@ Final goal: The webpage should resemble a polished professional electrical engin
 
 RESULT:
 Final version of web page has been working correctly
+
+
+## prompt 14:
+Enhance the existing circuit simulator by adding clear Live, Neutral, Voltage (V), and Current (I) indicators.
+
+1. Live and Neutral Lines
+
+- Identify the Live (L) line using red colour.
+- Identify the Neutral (N) line using blue colour.
+- Add clear L and N labels.
+- Keep the wire colours consistent throughout the circuit.
+- For DC circuits, use Positive (+) and Negative (−) labels instead.
+
+2. Voltage Indicators (V)
+
+- Display calculated voltage values near each component.
+- Show voltage polarity using + and − signs.
+- Update voltage readings automatically whenever the circuit changes.
+- Display values in volts (V).
+
+3. Current Indicators (I)
+
+- Display current direction using arrows along the wires.
+- Show calculated current values near the corresponding branches.
+- Use conventional current direction.
+- Display values in amperes (A) or milliamperes (mA).
+- Update current readings whenever component values or switch states change.
+
+4. Visual Design
+
+- Make all indicators clean, readable, and visually attractive.
+- Prevent voltage and current labels from overlapping components or wires.
+- Use small, professional measurement labels.
+- Add a legend explaining Live, Neutral, Voltage, and Current.
+- Keep the existing three-panel layout, component library, grid, and solver unchanged.
+
+5. Calculation Accuracy
+
+- All voltage and current indicators must use the actual calculated results from the existing nodal-analysis solver.
+- Do not generate random or estimated readings.
+- Ensure indicators update after every successful simulation.
+- Show appropriate errors when the circuit cannot be solved.
+
+Important: These are visual simulation conventions. Do not imply that colour labels alone establish safe real-world mains wiring.
+ 
+ RESULT:
+ web page has been created successfully
